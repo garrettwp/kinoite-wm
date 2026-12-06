@@ -1,0 +1,10 @@
+modules:
+  - type: dnf
+    repos:
+      files:
+        - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+    install:
+      packages:
+        - terra-release
+        # Add any Terra packages you want baked into the image below:
+        - scroll
