@@ -29,6 +29,6 @@ modules:
           - md.obsidian.Obsidian
           - me.proton.Pass
           - io.github.alainm23.planify
-          - com.github.zocker_160.SyncThingy
+          #- com.github.zocker_160.SyncThingy
           - org.signal.Signal
-          - com.visualstudio.code
+          #- com.visualstudio.code
