@@ -10,10 +10,11 @@ modules:
         - cava
         - qt6ct-kde
         - qt6-qtmultimedia
-        - danksearch
         - cliphist
         - matugen
         - dgop
         - quickshell-git
         - dms
+        - dux-calendar
+        - dux-search
 
