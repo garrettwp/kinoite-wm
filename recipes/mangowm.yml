@@ -5,6 +5,6 @@ modules:
         - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
     install:
       packages:
-        - terra-release
+        #- terra-release
         # Add any Terra packages you want baked into the image below:
         - mangowm
