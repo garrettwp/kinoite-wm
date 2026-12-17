@@ -17,4 +17,6 @@ modules:
         - dms
         - dux-calendar
         - dux-search
+        - dux-edit
+        - dux-files
 
