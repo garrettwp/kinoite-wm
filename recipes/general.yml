@@ -26,8 +26,8 @@ modules:
         - nodejs
         - ripgrep
         - tree-sitter-cli
-  - type: rpm-ostree
-    remove:
+  #- type: rpm-ostree
+  #  remove:
       # example: removing firefox (in favor of the flatpak)
       # "firefox" is the main package, "firefox-langpacks" is a dependency
       #- firefox
