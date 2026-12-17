@@ -1,3 +1,4 @@
-- type: script
+modules:
+  - type: script
     snippets:
       - "dnf5 upgrade --refresh -y 'kf6-*'"
